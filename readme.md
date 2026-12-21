@@ -1,6 +1,7 @@
 # 💚 Emerald Equipment ⛏️
 
 Expand your Minecraft arsenal with a complete emerald equipment tier! This datapack and resource pack combo adds craftable emerald tools, weapons, and armor that fill the gap between iron and diamond gear.
+
 ![Fantaz and his nautilus wearing emerald gear](https://cdn.modrinth.com/data/T3vt10wr/images/13bd509d5ad2f69254007a5aeb93dd8d165c0d60.png)
 
 ---
